@@ -1,4 +1,4 @@
-/* 5 oct 2026 */
+/* 26 nov 2026 */
 @font-face {
     font-family: 'ArefRuqaa-Bold';
     src: url('fonts/ArefRuqaa-Bold.ttf') format('truetype');
@@ -12,8 +12,8 @@
 }
 
 @font-face {
-    font-family: 'ae_furat_regular';
-    src: url('fonts/ae_furat_regular.ttf') format('truetype');
+    font-family: 'Panorama_Naskh_Regular';
+    src: url('fonts/Panorama_Naskh_Regular.ttf') format('truetype');
     font-display: swap;
 }
 
@@ -44,7 +44,7 @@ h1 {
 }
 
 h2 {
-    font-family: 'ae_furat_regular', sans-serif;
+    font-family: 'Panorama_Naskh_Regular', sans-serif;
     letter-spacing: 1px;
 }
 
